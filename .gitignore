@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local runtime artifacts
+scout_agent.db
+scan.log
+
+# Local tunnel/download tools
+cloudflared.exe
+
+# Notebook checkpoints and temp
+.ipynb_checkpoints/
+
+# Avoid committing notebooks that may contain local secrets
+test.ipynb

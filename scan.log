@@ -1,0 +1,199 @@
+[2026-04-17 12:37:03] 开始执行 Agent Security 扫描流程...
+[2026-04-17 12:37:06] 关键词命中: Agent security startup funding -> 6 条
+[2026-04-17 12:37:07] 关键词命中: AI agent security company -> 6 条
+[2026-04-17 12:37:09] 关键词命中: LLM agent security platform -> 6 条
+[2026-04-17 12:37:09] 关键词命中: autonomous agent cyber security startup -> 6 条
+[2026-04-17 12:37:10] 关键词命中: AI red teaming agent startup -> 6 条
+[2026-04-17 12:37:11] 关键词命中: agentic AI security investment -> 6 条
+[2026-04-17 12:37:11] 搜索结果总数：36
+[2026-04-17 12:37:11] 待分析候选数（去重后）：29
+[2026-04-17 12:37:11] [1/29] 分析中：Capsule Security Emerges From Stealth With $7 Million in Funding
+[2026-04-17 12:37:17] [2/29] 分析中：AI Agent Security Startup Capsule Raises $7M - inforcapital.com
+[2026-04-17 12:37:23] [3/29] 分析中：Capsule Security launches with $7M to secure AI agents at runtime
+[2026-04-17 12:37:28] [4/29] 分析中：Capsule Security Emerges From Stealth to Secure AI Agents at ...
+[2026-04-17 12:37:34] [5/29] 分析中：Capsule Security Exits Stealth to Stop Rogue AI Agents at Runtime
+[2026-04-17 12:37:40] [6/29] 分析中：AI Agents in Security: Empowering and Protecting the Modern
+[2026-04-17 12:37:45] [7/29] 分析中：AI Agent Security for Enterprise: Microsoft Cyber Pulse
+[2026-04-17 12:37:49] [8/29] 分析中：Agentic AI has companies excited—and security experts freaked
+[2026-04-17 12:37:55] [9/29] 分析中：AI Agent Security: Best Ways to Secure your AI Agent
+[2026-04-17 12:38:00] [10/29] 分析中：The multibillion-dollar AI security problem
+[2026-04-17 12:38:05] [11/29] 分析中：AI agents drafted into cybersecurity defense forces of companies
+[2026-04-17 12:38:11] [12/29] 分析中：Akto: #1 AI Agent Security Solution for Modern AI Security Teams
+[2026-04-17 12:38:16] [13/29] 分析中：VeriGenAI | Advanced Security Intelligence Platform for GenAI Systems
+[2026-04-17 12:38:22] [14/29] 分析中：GitHub - wearetyomsmnv/Awesome-LLMSecOps: LLM | Security
+[2026-04-17 12:38:29] [15/29] 分析中：LlamaFirewall: Building Guardrails for Autonomous AI Agents in an...
+[2026-04-17 12:38:34] [16/29] 分析中：Control at Stake: Evaluating the Security Landscape of LLM-Driven...
+[2026-04-17 12:38:39] [17/29] 分析中：How Prompt Injection Attacks Hijack AI Agents - DEV Community
+[2026-04-17 12:38:44] [18/29] 分析中：Mandiant Founder Raises $190M for Autonomous AI Security Startup
+[2026-04-17 12:38:49] [19/29] 分析中：Top 29 Startups developing AI for Cyber Security 2026
+[2026-04-17 12:38:54] [20/29] 分析中：10 Hot AI Security Startups To Know In 2025 - CRN
+[2026-04-17 12:38:59] [21/29] 分析中：AI Red Teaming Agent - Microsoft Foundry | Microsoft Learn
+[2026-04-17 12:39:04] [22/29] 分析中：Perform a red team evaluation via UI | AI Apps and Agents
+[2026-04-17 12:39:09] [23/29] 分析中：AI Red Teaming: The Complete Guide - GitHub
+[2026-04-17 12:39:15] [24/29] 分析中：AI Agent Red Teaming in 2025: A Practical Playbook for ...
+[2026-04-17 12:39:20] [25/29] 分析中：AI Red-Teaming for Beginners: Where to Start and What to Test
+[2026-04-17 12:39:26] [26/29] 分析中：Best AI Red Teaming Tools: Top Picks Buyers Guide
+[2026-04-17 12:39:31] [27/29] 分析中：Agentic AI growth will give this cybersecurity stock a big boost, Raymond James 
+[2026-04-17 12:39:36] [28/29] 分析中：Agentic AI Security Guide | Security Insider
+[2026-04-17 12:39:41] [29/29] 分析中：Investors flock to agentic AI as startups pitch fixes for cybersecurity gaps - D
+[2026-04-17 12:39:48] 扫描完成，新增入库（尝试）数量：25，失败数量：0
+[2026-04-17 12:39:48] 当前数据库评分最高 Top 5：
+[2026-04-17 13:05:29] 开始执行 Agent Security 扫描流程...
+[2026-04-17 13:05:32] 关键词命中: Agent security startup funding -> 4 条
+[2026-04-17 13:05:33] 关键词命中: AI agent security company -> 4 条
+[2026-04-17 13:05:34] 关键词命中: LLM agent security platform -> 4 条
+[2026-04-17 13:05:35] 关键词命中: autonomous agent cyber security startup -> 4 条
+[2026-04-17 13:05:37] 关键词命中: AI red teaming agent startup -> 4 条
+[2026-04-17 13:05:38] 关键词命中: agentic AI security investment -> 4 条
+[2026-04-17 13:05:38] 搜索结果总数：24
+[2026-04-17 13:05:38] 待分析候选数（去重后）：13
+[2026-04-17 13:05:38] 为降低负载，本轮仅分析前 12 条候选（可通过 SCOUT_MAX_CANDIDATES_PER_RUN 调整）。
+[2026-04-17 13:05:38] [1/12] 分析中：Ex-NSA Agents’ Security Startup Lands $8 Million In
+[2026-04-17 13:05:48] [2/12] 分析中：Ex-NSA Agents’ Security Startup Lands $8 Million In
+[2026-04-17 13:05:57] [3/12] 分析中：Noma Security | AI Security Platform for LLMs, RAG, & AI Agents
+[2026-04-17 13:06:06] [4/12] 分析中：Security of LLM-based agents regarding attacks, defenses, and ...
+[2026-04-17 13:06:16] [5/12] 分析中：AI Security Platform Explained: LLM, MCP & Agentic AI Protection
+[2026-04-17 13:06:26] [6/12] 分析中：Mandiant Founder Kevin Mandia Raises $189.9M for Armadin Security...
+[2026-04-17 13:06:35] [FATAL] 本轮执行失败: 'gbk' codec can't encode character '\xa3' in position 49: illegal multibyte sequence
+[2026-04-17 13:06:35] Traceback (most recent call last):
+  File "C:\cursor workplace\run_scan.py", line 363, in <module>
+    run_scan_pipeline()
+    ~~~~~~~~~~~~~~~~~^^
+  File "C:\cursor workplace\run_scan.py", line 347, in run_scan_pipeline
+    log(f"[{idx}/{len(candidates)}] 分析中：{item.get('title', '')[:80]}")
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\cursor workplace\run_scan.py", line 35, in log
+    print(line)
+    ~~~~~^^^^^^
+UnicodeEncodeError: 'gbk' codec can't encode character '\xa3' in position 49: illegal multibyte sequence
+
+[2026-04-17 13:07:08] 开始执行 Agent Security 扫描流程...
+[2026-04-17 13:07:09] 关键词命中: Agent security startup funding -> 4 条
+[2026-04-17 13:07:10] 关键词命中: AI agent security company -> 4 条
+[2026-04-17 13:07:11] 关键词命中: LLM agent security platform -> 4 条
+[2026-04-17 13:07:12] 关键词命中: autonomous agent cyber security startup -> 4 条
+[2026-04-17 13:07:13] 关键词命中: AI red teaming agent startup -> 4 条
+[2026-04-17 13:07:14] 关键词命中: agentic AI security investment -> 4 条
+[2026-04-17 13:07:14] 搜索结果总数：24
+[2026-04-17 13:07:14] 待分析候选数（去重后）：12
+[2026-04-17 13:07:14] [FATAL] 本轮执行失败: 'gbk' codec can't encode character '\u20ac' in position 58: illegal multibyte sequence
+[2026-04-17 13:07:14] Traceback (most recent call last):
+  File "C:\cursor workplace\run_scan.py", line 363, in <module>
+    run_scan_pipeline()
+    ~~~~~~~~~~~~~~~~~^^
+  File "C:\cursor workplace\run_scan.py", line 347, in run_scan_pipeline
+    log(f"[{idx}/{len(candidates)}] 分析中：{item.get('title', '')[:80]}")
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\cursor workplace\run_scan.py", line 35, in log
+    print(line)
+    ~~~~~^^^^^^
+UnicodeEncodeError: 'gbk' codec can't encode character '\u20ac' in position 58: illegal multibyte sequence
+
+[2026-04-17 13:07:24] 开始执行 Agent Security 扫描流程...
+[2026-04-17 13:07:26] 关键词命中: Agent security startup funding -> 4 条
+[2026-04-17 13:07:27] 关键词命中: AI agent security company -> 4 条
+[2026-04-17 13:07:28] 关键词命中: LLM agent security platform -> 4 条
+[2026-04-17 13:07:29] 关键词命中: autonomous agent cyber security startup -> 4 条
+[2026-04-17 13:07:30] 关键词命中: AI red teaming agent startup -> 4 条
+[2026-04-17 13:07:31] 关键词命中: agentic AI security investment -> 4 条
+[2026-04-17 13:07:31] 搜索结果总数：24
+[2026-04-17 13:07:31] 待分析候选数（去重后）：17
+[2026-04-17 13:07:31] 为降低负载，本轮仅分析前 12 条候选（可通过 SCOUT_MAX_CANDIDATES_PER_RUN 调整）。
+[2026-04-17 13:07:31] [1/12] 分析中：Ex-NSA Agents’ Security Startup Lands $8 Million In
+[2026-04-17 13:07:41] [2/12] 分析中：Ex-NSA Agents’ Security Startup Lands $8 Million In
+[2026-04-17 13:07:49] [3/12] 分析中：10 Leading AI Cybersecurity Companies to Watch Ranked
+[2026-04-17 13:07:58] [4/12] 分析中：Top 9 AI Security Vendors | Companies in 2026 - akto.io
+[2026-04-17 13:08:07] [5/12] 分析中：Private LLM - Secure, Compliant Enterprise AI | LLM.co
+[2026-04-17 13:08:16] [6/12] 分析中：LLM Cybersecurity | LLM.co
+[2026-04-17 13:08:23] [7/12] 分析中：Security-first AI Agents
+[2026-04-17 13:08:31] [8/12] 分析中：Custom LLM | Build and Deploy Custom LLM Software | LLM.co
+[2026-04-17 13:08:42] [9/12] 分析中：AI SOC Platform with Agentic AI SOC Analyst | Prophet Security
+[2026-04-17 13:08:53] [10/12] 分析中：AI Red Teaming Agent - Microsoft Foundry | Microsoft Learn
+[2026-04-17 13:09:01] [11/12] 分析中：Perform a red team evaluation via UI | AI Apps and Agents
+[2026-04-17 13:09:10] [12/12] 分析中：AI Red Teaming: The Complete Guide - GitHub
+[2026-04-17 13:09:20] 扫描完成，新增入库（尝试）数量：8，失败数量：0
+[2026-04-17 13:09:20] 当前数据库评分最高 Top 5：
+[2026-04-17 13:27:30] 开始执行 Agent Security 扫描流程...
+[2026-04-17 13:27:31] 关键词命中: Agent security startup funding -> 4 条
+[2026-04-17 13:27:32] 关键词命中: AI agent security company -> 4 条
+[2026-04-17 13:27:33] 关键词命中: LLM agent security platform -> 4 条
+[2026-04-17 13:27:34] 关键词命中: autonomous agent cyber security startup -> 4 条
+[2026-04-17 13:27:35] 关键词命中: AI red teaming agent startup -> 4 条
+[2026-04-17 13:27:36] 关键词命中: agentic AI security investment -> 4 条
+[2026-04-17 13:27:36] 搜索结果总数：24
+[2026-04-17 13:27:36] 待分析候选数（去重后）：16
+[2026-04-17 13:27:36] 为降低负载，本轮仅分析前 12 条候选（可通过 SCOUT_MAX_CANDIDATES_PER_RUN 调整）。
+[2026-04-17 13:27:36] [1/12] 分析中：7AI Raises $130M To Boost Agentic-Powered Security Operations
+[2026-04-17 13:27:45] [2/12] 分析中：The Week’s 10 Biggest Funding Rounds: Investment Slows, But Security And AI Rema
+[2026-04-17 13:27:46] 开始执行 Agent Security 扫描流程...
+[2026-04-17 13:27:47] 关键词命中: Agent security startup funding -> 4 条
+[2026-04-17 13:27:48] 关键词命中: AI agent security company -> 4 条
+[2026-04-17 13:27:49] 关键词命中: LLM agent security platform -> 4 条
+[2026-04-17 13:27:51] 关键词命中: autonomous agent cyber security startup -> 4 条
+[2026-04-17 13:27:52] 关键词命中: AI red teaming agent startup -> 4 条
+[2026-04-17 13:27:53] 关键词命中: agentic AI security investment -> 4 条
+[2026-04-17 13:27:53] 搜索结果总数：24
+[2026-04-17 13:27:53] 待分析候选数（去重后）：16
+[2026-04-17 13:27:53] 为降低负载，本轮仅分析前 12 条候选（可通过 SCOUT_MAX_CANDIDATES_PER_RUN 调整）。
+[2026-04-17 13:27:53] [1/12] 分析中：AI Agent Security Startup Capsule Raises $7M - inforcapital.com
+[2026-04-17 13:27:54] [3/12] 分析中：Security of LLM-based agents regarding attacks, defenses, and ...
+[2026-04-17 13:28:03] [2/12] 分析中：Zenity | Secure AI Agents Everywhere
+[2026-04-17 13:28:03] [4/12] 分析中：AI Security Platform Explained: LLM, MCP & Agentic AI Protection
+[2026-04-17 13:28:12] [3/12] 分析中：Lakera: The AI-Native Security Platform to Accelerate GenAI
+[2026-04-17 13:28:13] [5/12] 分析中：Securing Autonomous AI Agents: The Next Cyber Battleground
+[2026-04-17 13:28:23] [4/12] 分析中：GitHub - wearetyomsmnv/Awesome-LLMSecOps: LLM | Security
+[2026-04-17 13:28:24] [6/12] 分析中：10 Best Cybersecurity Tools for Protecting Your Startup
+[2026-04-17 13:28:33] [7/12] 分析中：Revolutionary autonomous cyberattack platform emerges on the
+[2026-04-17 13:28:34] [5/12] 分析中：Securing Autonomous AI Agents: The Next Cyber Battleground
+[2026-04-17 13:28:42] [8/12] 分析中：10 Cool Agentic Security Startups In 2026
+[2026-04-17 13:28:44] [6/12] 分析中：10 Best Cybersecurity Tools for Protecting Your Startup
+[2026-04-17 13:28:50] [9/12] 分析中：AI Red Teaming Agent - Microsoft Foundry | Microsoft Learn
+[2026-04-17 13:28:52] [7/12] 分析中：Revolutionary autonomous cyberattack platform emerges on the
+[2026-04-17 13:29:00] [8/12] 分析中：10 Cool Agentic Security Startups In 2026
+[2026-04-17 13:29:01] [10/12] 分析中：Perform a red team evaluation via UI | AI Apps and Agents
+[2026-04-17 13:29:10] [9/12] 分析中：AI Red Teaming Agent - Microsoft Foundry | Microsoft Learn
+[2026-04-17 13:29:10] [11/12] 分析中：AI Red Teaming: The Complete Guide - GitHub
+[2026-04-17 13:29:21] [10/12] 分析中：Lakera Red: AI Red Teaming and Penetration Testing
+[2026-04-17 13:29:21] [12/12] 分析中：AI Agent Red Teaming in 2025: A Practical Playbook for ...
+[2026-04-17 13:29:30] [11/12] 分析中：Red Teaming AI Is Not Just Model Testing or Prompt Injection.
+[2026-04-17 13:29:31] 扫描完成，新增入库（尝试）数量：10，失败数量：0
+[2026-04-17 13:29:31] 当前数据库评分最高 Top 5：
+[2026-04-17 13:29:40] [12/12] 分析中：Best AI Red Teaming Tools 2026: Top Picks Buyers Guide
+[2026-04-17 13:29:48] 扫描完成，新增入库（尝试）数量：10，失败数量：0
+[2026-04-17 13:29:48] 当前数据库评分最高 Top 5：
+[2026-04-17 13:42:54] 开始执行 Agent Security 扫描流程...
+[2026-04-17 13:42:56] 关键词命中: Agent security startup funding -> 4 条
+[2026-04-17 13:42:56] 关键词命中: AI agent security company -> 4 条
+[2026-04-17 13:42:58] 关键词命中: LLM agent security platform -> 4 条
+[2026-04-17 13:42:58] 关键词命中: autonomous agent cyber security startup -> 4 条
+[2026-04-17 13:42:59] 关键词命中: AI red teaming agent startup -> 4 条
+[2026-04-17 13:43:00] 关键词命中: agentic AI security investment -> 4 条
+[2026-04-17 13:43:02] Reddit 命中: Agent security startup funding -> 3 条
+[2026-04-17 13:43:03] Reddit 命中: AI agent security company -> 3 条
+[2026-04-17 13:43:03] Reddit 命中: LLM agent security platform -> 3 条
+[2026-04-17 13:43:04] Reddit 命中: autonomous agent cyber security startup -> 3 条
+[2026-04-17 13:43:05] Reddit 命中: AI red teaming agent startup -> 3 条
+[2026-04-17 13:43:05] Reddit 命中: agentic AI security investment -> 3 条
+[2026-04-17 13:43:06] [WARN] arXiv 搜索失败: Agent security startup funding | <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)>
+[2026-04-17 13:43:06] [WARN] arXiv 搜索失败: AI agent security company | <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)>
+[2026-04-17 13:43:06] [WARN] arXiv 搜索失败: LLM agent security platform | <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)>
+[2026-04-17 13:43:06] [WARN] arXiv 搜索失败: autonomous agent cyber security startup | <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)>
+[2026-04-17 13:43:07] [WARN] arXiv 搜索失败: AI red teaming agent startup | <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)>
+[2026-04-17 13:43:07] [WARN] arXiv 搜索失败: agentic AI security investment | <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)>
+[2026-04-17 13:43:07] 搜索结果总数：42（DDG=24, Reddit=18, arXiv=0）
+[2026-04-17 13:43:07] 待分析候选数（去重后）：20
+[2026-04-17 13:43:07] 为降低负载，本轮仅分析前 12 条候选（可通过 SCOUT_MAX_CANDIDATES_PER_RUN 调整）。
+[2026-04-17 13:43:07] [1/12] 分析中：Former MI5 officer lands €2.3 million for AI agent security startup...
+[2026-04-17 13:43:16] [2/12] 分析中：OpenAI and Spotify leaders back London-based AI agent security...
+[2026-04-17 13:43:24] [3/12] 分析中：GoPlus | The Leading Web3 and AI Agent Security Solutions
+[2026-04-17 13:43:32] [4/12] 分析中：Noma Security Named a Cool Vendor in the 2025... - Noma Security
+[2026-04-17 13:43:41] [5/12] 分析中：LLM Cybersecurity | LLM.co
+[2026-04-17 13:43:50] [6/12] 分析中：Security-first AI Agents
+[2026-04-17 13:43:59] [7/12] 分析中：Custom LLM | Build and Deploy Custom LLM Software | LLM.co
+[2026-04-17 13:44:10] [8/12] 分析中：AI SOC Platform with Agentic AI SOC Analyst | Prophet Security
+[2026-04-17 13:44:21] [9/12] 分析中：Understanding AI red teaming
+[2026-04-17 13:44:30] [10/12] 分析中：Gain RAG and Agentic AI Skills - Continue Your Journey With AI
+[2026-04-17 13:44:41] [11/12] 分析中：How agentic AI is reshaping enterprise cybersecurity | McKinsey
+[2026-04-17 13:44:49] [12/12] 分析中：Agentic AI growth will give this cybersecurity stock a big ...
+[2026-04-17 13:44:57] 扫描完成，新增入库（尝试）数量：9，失败数量：0
+[2026-04-17 13:44:57] 当前数据库评分最高 Top 5：
